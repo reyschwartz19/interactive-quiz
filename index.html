@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Interactive Quiz</title>
+        <link rel="stylesheet" href="quiz css/quiz.css">
+    </head>
+    <body>
+        <div class="question-holder">
+            <h1>Simple Quiz</h1>
+            <hr>
+           <div class="quiz">
+            <h2 class="question">The Question goes here</h2>
+            <div class="answer-buttons">
+                <button class="btn">Answer 1</button>
+                <button class="btn">Answer 2</button>
+                <button class="btn">Answer 3</button>
+                <button class="btn">Answer 4</button>
+            </div>  
+            
+            <div class="progress-bar">
+                <div class="outer">
+                    <div class="inner">
+                        <div id="number">
+                            10% 
+                        </div>
+                    </div>
+                </div>
+    
+                <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160px" height="160px">
+                    <defs>
+                       <linearGradient id="GradientColor">
+                          <stop offset="0%" stop-color="#e91e63" />
+                          <stop offset="100%" stop-color="#673ab7" />
+                       </linearGradient>
+                    </defs>
+                    <circle cx="80" cy="80" r="70" stroke-linecap="round" />
+            </svg>
+    
+            </div>
+            <div class="valution">
+                <h1>Score</h1>
+                <h2 id="total">2/10</h2>
+            </div>
+            <button class="next-button">Next</button> 
+        </div>
+        
+        </div>
+        <script src="quiz js/quiz.js"></script>
+    </body>
+</html>  

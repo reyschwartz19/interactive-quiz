@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aqua;
+}
+.question-holder{
+  margin: 100px auto 0;
+  background-color: aliceblue;
+  width: 40vw;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.question-holder h1{
+    color: #333333;
+    margin-bottom: 10px;
+}
+.quiz h2{
+    color: #333333;
+    margin: 10px 0;
+}
+.btn{
+    color: #333333;
+    background-color: aliceblue;
+    width: 100%;
+    text-align: left;
+    border: 1px solid aqua;
+    font-size: 17px;
+    margin: 5px 0;
+    border-radius: 5px;
+    padding: 5px;
+    transition: all 0.5s;
+}
+.btn:hover{
+    color: aliceblue;
+    background-color: #333333;
+}
+.next-button{
+    background-color: #333333;
+    color: aliceblue;
+    border-radius: 5px;
+    width: 100px;
+    margin: 10px auto;
+    border: 0;
+    padding: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    display: block;
+    display: none ;
+}
+.selected{
+    background-color: #333333;
+    color: aliceblue;
+}
+.progress-bar{
+    width: 160px;
+    height: 160px;
+     display: none;
+    position:  relative;
+     margin: 10px auto; 
+}
+
+.outer{
+    height: 160px;
+    width: 160px;
+    border-radius: 50%;
+    box-shadow: 6px 6px 10px -1px rgb(0, 0, 0,0.15),
+                -6px -6px 10px -1px rgba(255,255,255,0.7);
+    padding: 20px;
+}
+.inner{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset  4px 4px 6px -1px rgba(0, 0, 0,0.2),
+                inset  -4px -4px 6px -1px rgba(255,255,255,0.7),
+                -0.5px -0.5px 0px rgba(255,255,255,1),
+                0.5px 0.5px 0px rgba(0,0,0,0.15),
+                0px 12px 10px -10px rgba(0,0,0,0.05);
+}
+#number{
+    font-weight: 600px;
+    color: #333333;
+    font-size: 40px;
+}
+circle{
+    fill: none;
+    stroke: url(#GradientColor);
+    stroke-width: 20px;
+    stroke-dasharray: 472;
+    stroke-dashoffset: 472;
+    transition: stroke-dashoffset 2s ease;
+}
+svg{
+    position: absolute;
+    top: 0;
+    left: 0;;
+}
+.valution{
+    display: none;
+    margin: 10px auto;
+    text-align: center;
+}
